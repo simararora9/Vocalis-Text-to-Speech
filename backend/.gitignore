@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+speech_history.db
+generated_audio/*
+!generated_audio/.gitkeep

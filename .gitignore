@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+backend/speech_history.db
+backend/generated_audio/*
+!backend/generated_audio/.gitkeep
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# macOS / editor
+.DS_Store
+.vscode/
+.idea/
