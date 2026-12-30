@@ -1,4 +1,5 @@
 # Vocalis — Text-to-Speech Application
+![Vocalis Text-to-Speech Application](screenshot.png)
 
 A full-stack multilingual text-to-speech web application built with React, Flask, Edge-TTS and SQLite.
 
