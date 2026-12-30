@@ -5,6 +5,9 @@
 A full-stack multilingual text-to-speech web application built with React, Flask, Edge-TTS and SQLite.
 
 ## Live Demo
+## Project Demo Video
+
+[▶ Watch Vocalis – Text-to-Speech Demo](Vocalis-Demo.mp4)
 
 Try the application here: [Open Vocalis](https://vocalis-frontend-hgqw.onrender.com)
 ## Features
